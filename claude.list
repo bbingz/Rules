@@ -1,14 +1,43 @@
-# Claude and Anthropic URL/process list
+# Claude and Anthropic domain and macOS process list
 # Sources:
-# - https://docs.anthropic.com/en/docs/claude-code/corporate-proxy
-# - SukkaLab AI ruleset and observed local Surge traffic
+# - https://code.claude.com/docs/en/network-config
+# - https://code.claude.com/docs/en/desktop
+# - https://platform.claude.com/docs/en/api/ip-addresses
+# - Official Claude Desktop / Claude Code binaries & live DoH verification (2026-12-14)
 # PROCESS-NAME rules apply on Surge Mac and are ignored by Surge iOS.
 
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claude.app
 DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claude.site
+DOMAIN-SUFFIX,claude.design
+DOMAIN-SUFFIX,claude.dev
+DOMAIN-SUFFIX,claude.new
+DOMAIN-SUFFIX,claudestudio.com
+DOMAIN-SUFFIX,claudepages.dev
+DOMAIN-SUFFIX,claudemcpclient.com
+DOMAIN-SUFFIX,ant.dev
+DOMAIN-SUFFIX,antspace.dev
+DOMAIN-SUFFIX,claudeacademy.com
+DOMAIN-SUFFIX,anthropic.team
+DOMAIN-SUFFIX,chatbotclaude.com
+DOMAIN-SUFFIX,statsig.anthropic.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
+DOMAIN,browser-intake-us5-datadoghq.com
+DOMAIN,o1158394.ingest.us.sentry.io
+DOMAIN,servd-anthropic-website.b-cdn.net
+DOMAIN,claude.googleapis.com
+DOMAIN,claude.fedstart.com
+DOMAIN,mcp-server-gcal-586545259222.us-central1.run.app
+DOMAIN,mcp-server-gmail-110131437935.us-central1.run.app
+DOMAIN,mcp-server-gdrive-532483229523.us-central1.run.app
 
+# macOS Surge Mac process rules (ignored by Surge iOS)
 PROCESS-NAME,/Applications/Claude.app/
+PROCESS-NAME,/Users/*/.local/share/claude/versions/*
+PROCESS-NAME,/Users/*/.local/share/claude/ClaudeCode.app/Contents/MacOS/*
 PROCESS-NAME,claude

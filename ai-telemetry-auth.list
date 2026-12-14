@@ -1,0 +1,19 @@
+# Shared AI SDK telemetry, feature-flag & auth anti-shadow list (place above AdBlock/Reject)
+# Verified 2026-12-14 against SukkaLab domainset/reject.conf.
+
+DOMAIN-SUFFIX,segment.io
+DOMAIN-SUFFIX,intercom.io
+DOMAIN,api-visitor-analytics.intercom.com
+DOMAIN-SUFFIX,launchdarkly.com
+DOMAIN,api.statsigcdn.com
+DOMAIN-SUFFIX,statsigapi.net
+DOMAIN,api.statsig.com
+DOMAIN-SUFFIX,featuregates.org
+DOMAIN-SUFFIX,beyondwickedmapping.org
+DOMAIN,prodregistryv2.org
+DOMAIN,browser-intake-datadoghq.com
+DOMAIN,browser-intake-datadoghq.eu
+DOMAIN,api.workos.com
+DOMAIN,forwarder.workos.com
+DOMAIN,analytics.workos.com
+DOMAIN-SUFFIX,clerk-telemetry.com

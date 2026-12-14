@@ -1,8 +1,7 @@
-# Cursor domains and macOS process paths
+# Cursor / Anysphere domains and macOS process paths
 # Sources:
 # - https://cursor.com/security
-# - Cursor 3.16.2 product metadata and network-diagnostics assets
-# - Observed Surge traffic on the managed Macs, verified 2026-08-16
+# - Cursor & cursor-agent product binaries and network-diagnostics assets (verified 2026-12-14)
 #
 # Shared providers such as GitHub, npm, Vercel, WorkOS, and broad AWS domains
 # are intentionally excluded.
@@ -16,7 +15,14 @@ DOMAIN-SUFFIX,cursor.so
 DOMAIN-SUFFIX,cursorvm.com
 DOMAIN,cursor.blob.core.windows.net
 DOMAIN,anysphere-binaries.s3.us-east-1.amazonaws.com
+DOMAIN-SUFFIX,anysphere.co
+DOMAIN-SUFFIX,anysphere.inc
+DOMAIN,agent-stores.s3.amazonaws.com
+DOMAIN,agent-stores.s3.us-east-1.amazonaws.com
+DOMAIN,ptht05hbb1ssoooe.public.blob.vercel-storage.com
+DOMAIN,o447951.ingest.sentry.io
 
 # PROCESS-NAME rules apply on Surge Mac and are ignored by Surge iOS.
 PROCESS-NAME,/Applications/Cursor.app/
 PROCESS-NAME,/Users/bing/.local/share/cursor-agent/
+PROCESS-NAME,cursor-agent

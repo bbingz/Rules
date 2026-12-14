@@ -1,0 +1,22 @@
+# OpenAI / ChatGPT / Codex / Sora / Prism domain list
+# Verified 2026-12-14 via OpenAI Help Center (9247338), FedRAMP docs, ChatGPT.app & codex binaries.
+
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,oaistatsig.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaimerge.com
+DOMAIN-SUFFIX,chat.com
+DOMAIN-SUFFIX,chatgpt.site
+DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,crixet.com
+DOMAIN-SUFFIX,searchgpt.com
+DOMAIN-SUFFIX,chatgpt.livekit.cloud
+DOMAIN,oaisidekickupdates.blob.core.windows.net
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
+DOMAIN,o33249.ingest.sentry.io
+DOMAIN,o33249.ingest.us.sentry.io
+DOMAIN-WILDCARD,chatgpt-async-webps-prod-*.webpubsub.azure.com
